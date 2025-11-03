@@ -1,0 +1,500 @@
+   23  python3 driver.py -w1
+   24  ./bump_test
+   25  python3 driver.py -w1
+   26  make clean
+   27  make debug
+   28  python3 driver.py -w1
+   29  python3 driver.py
+   30  ./heap_runner
+   31  make clean
+   32  make debug
+   33  make heap_runner
+   34  ./heap_runner
+   35  make clean
+   36  make debug
+   37  python3 driver.py -w1
+   38  python3 driver.py
+   39  make clean
+   40  make debug
+   41  make clean
+   42  make debug
+   43  python3 driver.py
+   44  python3 driver.py -w1
+   45  ./heap_runner
+   46  make clean
+   47  make debug
+   48  make clean
+   49  make debug
+   50  make heap_runner
+   51  ./runner
+   52  make
+   53  ./runner
+   54  ./heap_runner
+   55  make clean
+   56  make debug
+   57  ./heap_runner
+   58  python3 driver.py -w1
+   59  python3 driver.py
+   60  make clean
+   61  make debug
+   62  make clean
+   63  make debug
+   64  python3 driver.py
+   65  make clean
+   66  make debug
+   67  python3 driver.py
+   68  python3 driver.py -w1
+   69  python3 driver.py
+   70  make clean
+   71  make debug
+   72  make clean
+   73  make debug
+   74  python3 driver.py
+   75  python3 driver.py -w1
+   76  git commit -m check_heap.c
+   77  git push
+   78  make clean
+   79  make debug
+   80  make heap_runner
+   81  ./heap_runner
+   82  make clean
+   83  make debug
+   84  make clean
+   85  make debug
+   86  ./heap_runner
+   87  make clean
+   88  make debug
+   89  make debug
+   90  make clean
+   91  make debug
+   92  ./heap_runner
+   93  make clean
+   94  make debug
+   95  ./heap_runner
+   96  python3 driver.py
+   97  make clean
+   98  make debug
+   99  make clean
+  100  make debug
+  101  make clean
+  102  make debug
+  103  make clean
+  104  make debug
+  105  make clean
+  106  make debug
+  107  make clean
+  108  make debug
+  109  ./heap_runner
+  110  python3 driver.py -w1
+  111  python3 driver.py
+  112  git commit -m check_heap.c
+  113  git push
+  114  make clean
+  115  make debug
+  116  ./heap_runner
+  117  make clean
+  118  make debug
+  119  ./heap_runner
+  120  make clean
+  121  make debug
+  122  ./heap_runner
+  123  make clean
+  124  make debug
+  125  ./heap_runner
+  126  make clean
+  127  make debug
+  128  make clean
+  129  make debug
+  130  ./heap_runner
+  131  make clean
+  132  make debug
+  133  ./heap_runner
+  134  make clean
+  135  make debug
+  136  ./heap_runner
+  137  make clean
+  138  make debug
+  139  make clean
+  140  make debug
+  141  make clena
+  142  make clean
+  143  make debug
+  144  make clean
+  145  make debug
+  146  ./heap_runner
+  147  make clean
+  148  make debug
+  149  make clean
+  150  make debug
+  151  ./heap runner
+  152  ./heap_runner
+  153  python3 driver.py -w1
+  154  make clean
+  155  make debug
+  156  ./heap_runner
+  157  make debug
+  158  make clean
+  159  make debug
+  160  make clean
+  161  make debug
+  162  make clean
+  163  make debug
+  164  ./heap_runner
+  165  python3 driver.py -w1
+  166  python3 driver.py
+  167  git add
+  168  git commit -m check_heap.c
+  169  git push
+  170  make clean
+  171  make debug
+  172  python3 driver.py
+  173  ./heap_runner
+  174  python3 driver.py -w1
+  175  make clean
+  176  make debug
+  177  python3 driver.py
+  178  ./runner -r trace.rep
+  179  ./runner -r ./traces/week2/basic/amptjp.rep
+  180  make clean
+  181  make debug
+  182  ./heap_runner
+  183  ./runner -r ./traces/week2/basic/amptjp.rep
+  184  python3 driver.py -w1
+  185  python3 driver.py
+  186  make clean
+  187  make debug
+  188  ./heap_runner
+  189  python3 driver.py -w1
+  190  ./bump_test
+  191  make clena
+  192  make clean
+  193  make debug
+  194  ./heap_runner
+  195  ./runner -r ./traces/week2/basic/amptjp.rep
+  196  gdb bin/ci
+  197  make clean 
+  198  make debug
+  199  make clean
+  200  make debug
+  201  ./heap_runner
+  202  python3 driver.py -w1
+  203  python3 driver.py
+  204  make clean
+  205  make debug
+  206  ./heap_runner
+  207  python3 driver.py
+  208  ./runner -r ./traces/week2/basic/amptjp.rep
+  209  gdb --args ./runner -r ./traces/week2/basic/amptjp.rep
+  210  make clean
+  211  make all
+  212  make debug
+  213  ./runner -r ./traces/week2/basic/amptjp.rep
+  214  python3 driver.py
+  215  git commit -m check_heap.c
+  216  git push
+  217  python3 driver.py
+  218  ls
+  219  ../
+  220  cd ..
+  221  pwd
+  222  touch ~/.gdbinit
+  223  ls
+  224  ls -a
+  225  echo "set history save on"
+  226  echo "set history save on" > ~/.gdbinit
+  227  cat ~/.gdbinit
+  228  ssh-keygen -t ed25519
+  229  cat /u/emiliano/.ssh/id_ed25519.pub
+  230  mkdir UTCStesting
+  231  ls
+  232  cd UTCStesting
+  233  pwd
+  234  git clone ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICFvHaxvr38GPHzyFy58uV+L4KuZOa/yMUOjbBD1EFYe emiliano@alexandrite
+  235  git clone git@github.com:emilianorios2024/UTCStesting.git
+  236  pwd
+  237  git clone git@github.com:emilianorios2024/UTCStesting.git
+  238  git clone git@github.com:emilianorios2024/UTCStesting.git
+  239  ls
+  240  cd UTCStesting
+  241  pwd
+  242  bash
+  243  ls
+  244  make
+  245  make
+  246  make
+  247  make
+  248  ls
+  249  cd UTCStesting
+  250  make
+  251  ./mini_ci testcases/basic_add.s
+  252  make check
+  253  make clean
+  254  ./mini_ci testcases/basic_add.s
+  255  bash
+  256  ./mini_ci testcases/basic_add.s
+  257  ./mini_ci testcases/basic_add.s
+  258  ./mini_ci testcases/basic_add.s
+  259  ./mini_ci testcases/basic_add.s
+  260  ls
+  261  make
+  262  ls
+  263  ./mini_ci testcases/basic_add.s
+  264  make debug
+  265  make clean
+  266  make debug
+  267  gdb mini_ci
+  268  make clean
+  269  make
+  270  ./mini_ci testcases/basic_add.s
+  271  make cleanmake clean
+  272  make clean
+  273  make
+  274  make
+  275  make clean
+  276  make debug
+  277  ./mini_ci testcases/basic_add.s
+  278  ./mini_ci testcases/basic_add.s
+  279  ./mini_ci testcases/basic_div.s
+  280  ./mini_ci_reference/basic_div.s
+  281  ./mini_ci_reference basic_div.s
+  282  ./mini_ci_reference/basic_div.s
+  283  make 
+  284  ./mini_ci_reference testcases/basic_div.s
+  285  mini_ci_reference testcases/basic_div.s
+  286  ./mini_ci_reference testcases/basic_div.s
+  287  make clean
+  288  make debug
+  289  make check
+  290  ls
+  291  cd UTCStesting/
+  292  ls
+  293  make
+  294  make clean
+  295  make 
+  296  make clean
+  297  make
+  298  ./mini_ci_reference
+  299  ls -l mini_ci_reference
+  300  chmod +x mini_ci_reference
+  301  ./mini_ci_reference
+  302  make check
+  303  make clean
+  304  make debug
+  305  mini_ci testcases/basic_sub.s
+  306  mini_ci testcases/err_ops.s
+  307  make clean
+  308  make debug
+  309  gdb
+  310  gdb mini_ci
+  311  mini_ci testcases/err_ops.s
+  312  make cleanmak
+  313  make clean
+  314  make 
+  315  mini_ci testcases/err_ops.s
+  316  make check
+  317  make cleanA
+  318  make debug
+  319  gdb mini_ci
+  320  make clean
+  321  make
+  322  mini_ci testcases/err_ops2.s
+  323  make clean
+  324  make
+  325  mini_ci testcases/err_ops2.s
+  326  make check
+  327  history 
+  328  hisotry > logfile.txt
+  329  history > logfile.txt
+  330  ls
+  331  echo logfile.txt 
+  332  cat logfile.txt 
+  333  make clean
+  334  make debug
+  335  gdb
+  336  git status
+  337  git add .
+  338  git status
+  339  git commmit -m "finished"
+  340  git commit -m "finished"
+  341  git status
+  342  git push
+  343  cd ..
+  344  cd UTCStesting/
+  345  git log
+  346  ls
+  347  cd UTCStesting/
+  348  cd ..
+  349  rm -rf UTCStesting
+  350  ls
+  351  ls
+  352  pwd
+  353  touch ~/.gdbinit
+  354  ls
+  355  ls -a
+  356  echo set history save on > ~/.gdbinit
+  357  cat ~/.gdbinit
+  358  ls
+  359  ls -a
+  360  cat ~/.gdbinit
+  361  mkdir versionb
+  362  cd versionb/
+  363  pwd
+  364  git clone git@github.com:emilianorios2024/test-1.git
+  365  ls
+  366  cd test-1/
+  367  ls
+  368  ls
+  369  cd
+  370  ls
+  371  pwd
+  372  cd versionb/
+  373  ls
+  374  cd test-1/
+  375  ls
+  376  cd mastery-version-b-master/
+  377  ls
+  378  ls
+  379  make
+  380  cd test-1/
+  381  cd test-1/
+  382  make
+  383  cd test-1/
+  384  pwd
+  385  ls
+  386  cd test-1/
+  387  ls
+  388  cd mastery-version-b-master/
+  389  make
+  390   ./mini_ci testcases/basic_add.s
+  391  make check
+  392  chmod +x mini_ci_reference
+  393  ls -a
+  394  ls -l
+  395  make clean
+  396  make
+  397  make check
+  398  make clean
+  399  make debug
+  400  gdc mini_ci
+  401  clear
+  402  gdb mini_ci
+  403  make
+  404  ./mini_ci
+  405  ./mini_ci testcases/basic_add.s
+  406  make
+  407  ./mini_ci testcases/basic_add.s
+  408  make check
+  409  cd ..
+  410  rm -rf test-1
+  411  ls
+  412  cd ..
+  413  rm -rf test-1
+  414  cd
+  415  git clone git@github.com:CS429-FA2025/shared-repo-version-b-emilianorios2024.git
+  416  git remote -v
+  417  make trex
+  418  make stego
+  419  make trex
+  420  make trex
+  421  git remote -v
+  422  make stego
+  423  make trex
+  424  orderlogs testcases/all_new
+  425  ./orderlogs testcases/all_new
+  426  ls
+  427  ./BIN_DIR testcases/all_
+  428  cd bin
+  429  ls
+  430  make
+  431  make trex
+  432  ls
+  433  ./orderlogs testcases/all_new
+  434  cd ..
+  435  ls
+  436  cd bin/
+  437  ls
+  438  ./orderlogs
+  439  ./orderlogs -f testcases/all_new
+  440  ./orderlogs -f
+  441  ./orderlogs -f all_new
+  442  ./orderlogs -f
+  443  make clean
+  444  cd ..
+  445  make spinosaurus
+  446  make trike
+  447  gdc orderlogs
+  448  gdc reorder.c
+  449  ls
+  450  cd bin
+  451  ls
+  452  cd ..
+  453  bin orderlogs testcases/all_new
+  454  ls -l
+  455  cd bin
+  456  ls -l
+  457  ./orderlogs
+  458  ./orderlogs testcases/all_new
+  459  -f ./orderlogs testcases/all_new
+  460  history > shell_logs.txt
+  461  cat shell_logs.txt
+  462  git status
+  463  git add .
+  464  git status
+  465  git add .
+  466  git commit -m "a"
+  467  git push
+  468  cd ..
+  469  /..
+  470  cd ..
+  471  rm -rf shared-repo-version-b-emilianorios2024/
+  472  ls
+  473  git clone git@github.com:emilianorios2024/bruh.git
+  474  ls
+  475  cd bruh
+  476  ls
+  477  history
+  478  git status
+  479  git add .
+  480  git status
+  481  git commited -m "yay"
+  482  git commit -m "yay"
+  483  git status
+  484  git push
+  485  git clone git@github.com:emilianorios2024/bruh2.git
+  486  ls
+  487  cd bruh2
+  488  ls
+  489  cd mastery-version-beta-master/
+  490  ls
+  491  cd mastery-version-beta-master/
+  492  ls
+  493  pwd
+  494  ls
+  495  clear
+  496  ls
+  497  make moana
+  498  ./bin/second_trie
+  499  ./bin/second_trie -f testcases/dinosaurs.in 
+  500  ./bin/second_trie -f testcases/dinosaurs.in 
+  501  ls
+  502  cd mastery-version-beta-master/
+  503  ls
+  504  cd mastery-version-beta-master/
+  505  ls
+  506  ./bin/second_trie -f testcases/dinosaurs.in 
+  507  make tamatoa
+  508  chmod +x trie_ref
+  509  ls - l trie_ref
+  510  ls -l trie_ref
+  511  make tamatoa
+  512  make nalo
+  513  make maui
+  514  gdb bin/second_trie 
+  515  make nalo
+  516  make moana
+  517  ./bin/second_trie -f testcases/dinosaurs.in 
+  518  make nalo
+  519  make moana
+  520  ./bin/second_trie -f testcases/dinosaurs.in 
+  521  make tamatoa
+  522  history > shell_logs.txt
